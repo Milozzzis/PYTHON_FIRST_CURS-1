@@ -47,3 +47,14 @@
 #   Доставок нет
 
 # Решение
+n = int(input())
+
+if n == 0:
+    print("Доставок нет")
+else:
+    late = []
+    for i in range(n):
+        late.append(int(input()) > 0)
+
+    percent = sum(late) / n * 100
+    print(f"Просрочено: {percent:.2f}%")

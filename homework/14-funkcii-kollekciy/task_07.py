@@ -35,3 +35,16 @@
 #   Пустых позиций нет
 
 # Решение
+n = int(input())
+stock = []
+for i in range(n):
+    stock.append(int(input()))
+
+found = False
+for i in range(n):
+    if stock[i] == 0:
+        print(i + 1)
+        found = True
+
+if not found:
+    print("Пустых позиций нет")

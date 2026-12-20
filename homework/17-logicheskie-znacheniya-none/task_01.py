@@ -20,3 +20,8 @@
 #   Здравствуйте, Гость
 
 # Решение
+name = input()
+
+greeting_name = name or "Гость"
+
+print(f"Здравствуйте, {greeting_name}")

@@ -24,3 +24,11 @@
 #   []
 
 # Решение
+n = int(input())
+purchases = []
+for i in range(n):
+    purchases.append(input())
+
+del purchases[-1]
+
+print(purchases)

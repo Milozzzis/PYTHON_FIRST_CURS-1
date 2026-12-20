@@ -29,3 +29,10 @@
 #   С конца:
 
 # Решение
+days = input()
+
+every_other = slice(None, None, 2)
+reversed_days = slice(None, None, -1)
+
+print("Через день:", days[every_other])
+print("С конца:", days[reversed_days])

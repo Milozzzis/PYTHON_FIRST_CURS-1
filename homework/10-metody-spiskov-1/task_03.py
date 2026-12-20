@@ -29,3 +29,9 @@
 #   [101, 102, 103, 999]
 
 # Решение
+queue = [1041, 1042, 1043]
+
+urgent = int(input())
+queue.insert(0, urgent)
+
+print(queue)

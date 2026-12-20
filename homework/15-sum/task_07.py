@@ -35,3 +35,15 @@
 #   Дней теплее среднего: 0
 
 # Решение
+n = int(input())
+temps = []
+for i in range(n):
+    temps.append(int(input()))
+
+average = sum(temps) / n
+
+warm = []
+for t in temps:
+    warm.append(t > average)
+
+print("Дней теплее среднего:", sum(warm))

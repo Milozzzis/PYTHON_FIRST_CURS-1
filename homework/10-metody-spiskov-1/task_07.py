@@ -39,3 +39,7 @@
 #   Всего: 1
 
 # Решение
+total = 0
+for i in range(7):
+    total += int(input())
+print("Всего шагов:", total)
